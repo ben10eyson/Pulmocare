@@ -1,0 +1,3 @@
+Module: https://tfhub.dev/google/yamnet/1
+Download Time: 2026-03-21 21:20:53.161480
+Downloader Hostname: Nachiket-2004 (PID:16880)
